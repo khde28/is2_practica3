@@ -1,0 +1,44 @@
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools >= 40.8.0
+* Getting build dependencies for sdist...
+running egg_info
+creating mi_app_web.egg-info
+writing mi_app_web.egg-info/PKG-INFO
+writing dependency_links to mi_app_web.egg-info/dependency_links.txt
+writing namespace_packages to mi_app_web.egg-info/namespace_packages.txt
+writing requirements to mi_app_web.egg-info/requires.txt
+writing top-level names to mi_app_web.egg-info/top_level.txt
+writing manifest file 'mi_app_web.egg-info/SOURCES.txt'
+reading manifest file 'mi_app_web.egg-info/SOURCES.txt'
+writing manifest file 'mi_app_web.egg-info/SOURCES.txt'
+* Building sdist...
+running sdist
+running egg_info
+writing mi_app_web.egg-info/PKG-INFO
+writing dependency_links to mi_app_web.egg-info/dependency_links.txt
+writing namespace_packages to mi_app_web.egg-info/namespace_packages.txt
+writing requirements to mi_app_web.egg-info/requires.txt
+writing top-level names to mi_app_web.egg-info/top_level.txt
+reading manifest file 'mi_app_web.egg-info/SOURCES.txt'
+writing manifest file 'mi_app_web.egg-info/SOURCES.txt'
+warning: sdist: standard file not found: should have one of README, README.rst, README.txt, README.md
+
+running check
+creating mi_app_web-1.0.0
+creating mi_app_web-1.0.0/mi_app_web.egg-info
+copying files to mi_app_web-1.0.0...
+copying app.py -> mi_app_web-1.0.0
+copying setup.py -> mi_app_web-1.0.0
+copying mi_app_web.egg-info/PKG-INFO -> mi_app_web-1.0.0/mi_app_web.egg-info
+copying mi_app_web.egg-info/SOURCES.txt -> mi_app_web-1.0.0/mi_app_web.egg-info
+copying mi_app_web.egg-info/dependency_links.txt -> mi_app_web-1.0.0/mi_app_web.egg-info
+copying mi_app_web.egg-info/namespace_packages.txt -> mi_app_web-1.0.0/mi_app_web.egg-info
+copying mi_app_web.egg-info/requires.txt -> mi_app_web-1.0.0/mi_app_web.egg-info
+copying mi_app_web.egg-info/top_level.txt -> mi_app_web-1.0.0/mi_app_web.egg-info
+copying mi_app_web.egg-info/zip-safe -> mi_app_web-1.0.0/mi_app_web.egg-info
+copying mi_app_web.egg-info/SOURCES.txt -> mi_app_web-1.0.0/mi_app_web.egg-info
+Writing mi_app_web-1.0.0/setup.cfg
+Creating tar archive
+removing 'mi_app_web-1.0.0' (and everything under it)
+Successfully built mi_app_web-1.0.0.tar.gz

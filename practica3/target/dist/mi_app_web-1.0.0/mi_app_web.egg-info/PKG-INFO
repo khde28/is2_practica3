@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: mi_app_web
+Version: 1.0.0
+Summary: Aplicación web Flask con PyBuilder
+Home-page: https://github.com/khde28/is2_practica3.git
+Author: 
+Author-email: 
+Maintainer: 
+Maintainer-email: 
+Classifier: Development Status :: 3 - Alpha
+Classifier: Programming Language :: Python
+Requires-Dist: flask
+Requires-Dist: flask-sqlalchemy
+Dynamic: classifier
+Dynamic: description
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: requires-dist
+Dynamic: summary
+
+Aplicación web Flask con PyBuilder
